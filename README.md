@@ -12,14 +12,19 @@ A multiversal narrative series where an ethereal being capable of traversing tim
 
 ## Novel Series Structure
 
-### Novel 1: Fantasy Magical Tech World
-- **Setting:** A world combining magical elements with technology
+### Novel 1: Dead Gods Walking
+- **Theme:** Gods aren't dead, they're dormant/shattered
+- **Premise:** Their pieces are scattered in mortals. Protagonist finds one — now what?
 - **Target Word Count:** 120,000 words
 - **Protagonist:** [To be developed]
 - **Status:** Planning
 
-### Future Novels
-- Novel 2: [World type TBD]
+### Novel 2: The Wish
+- **Theme:** Someone made a wish that came true
+- **Premise:** The consequences shape the world. Story starts in the aftermath.
+- **Target Word Count:** 120,000 words
+- **Protagonist:** [To be developed]
+- **Status:** Planning
 - Novel 3: [World type TBD]
 
 ## Key Features
@@ -61,7 +66,7 @@ Use Claude Code to help with:
 
 ## Word Count Goal Tracking
 
-### Novel 1: Fantasy Magical Tech
+### Novel 1: Dead Gods Walking
 - Target: 120,000 words
 - Chapter 1: [In progress]
 - Chapter 2: [Planned]
