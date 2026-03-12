@@ -19,8 +19,12 @@ A multiversal narrative series where an ethereal being capable of traversing tim
 - **Protagonist:** [To be developed]
 - **Status:** Planning
 
-### Future Novels
-- Novel 2: [World type TBD]
+### Novel 2: The Wish
+- **Theme:** Someone made a wish that came true
+- **Premise:** The consequences shape the world. Story starts in the aftermath.
+- **Target Word Count:** 120,000 words
+- **Protagonist:** [To be developed]
+- **Status:** Planning
 - Novel 3: [World type TBD]
 
 ## Key Features
